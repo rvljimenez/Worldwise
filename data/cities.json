@@ -1,0 +1,64 @@
+{
+  "cities": [
+    {
+      "id": "d270",
+      "cityName": "Hendudar",
+      "country": "Iran (Islamic Republic of)",
+      "emoji": "🇮🇷",
+      "date": "2025-08-14T09:14:44.292Z",
+      "notes": "",
+      "position": {
+        "lat": "33.76586224238761",
+        "lng": "49.2626953125"
+      }
+    },
+    {
+      "id": "0c2f",
+      "cityName": "Ar Ruţbah",
+      "country": "Iraq",
+      "emoji": "🇮🇶",
+      "date": "2025-08-14T09:14:46.325Z",
+      "notes": "",
+      "position": {
+        "lat": "32.62892587834323",
+        "lng": "41.74804687500001"
+      }
+    },
+    {
+      "id": "21ed",
+      "cityName": "Albarracin",
+      "country": "Spain",
+      "emoji": "🇪🇸",
+      "date": "2025-08-19T18:01:29.951Z",
+      "notes": "",
+      "position": {
+        "lat": "40.33462839485405",
+        "lng": "-1.3787841796875"
+      }
+    },
+    {
+      "id": "73dd",
+      "cityName": "Alcazar del Rey",
+      "country": "Spain",
+      "emoji": "🇪🇸",
+      "date": "2025-08-19T18:01:32.399Z",
+      "notes": "",
+      "position": {
+        "lat": "40.04964706577762",
+        "lng": "-2.8070068359375004"
+      }
+    },
+    {
+      "id": "c693",
+      "cityName": "Manila",
+      "country": "Philippines (the)",
+      "emoji": "🇵🇭",
+      "date": "2025-08-19T18:01:47.519Z",
+      "notes": "",
+      "position": {
+        "lat": "14.600214545288711",
+        "lng": "121.02298736572267"
+      }
+    }
+  ]
+}
